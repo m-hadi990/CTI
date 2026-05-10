@@ -1251,6 +1251,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/UPinar/contrastapi" target="_blank">ContrastAPI</a>
+        </td>
+        <td>
+            Security intelligence API with 49 MCP tools for AI agents. Provides WHOIS, CVE lookup with composite risk score (CVSS+EPSS+KEV+PoC fusion), MITRE ATLAS (AI/ML attack catalog) and D3FEND defenses, SSL/TLS analysis, DNS records, subdomain enumeration, IOC enrichment, threat intelligence, web intelligence (robots.txt, redirect-chain, email/brand/SEO), and security header validation through a unified REST API. Anonymous + Pro tier (API key).
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/CrowdStrike/CrowdFMS" target="_blank">CrowdFMS</a>
         </td>
         <td>
